@@ -5,25 +5,26 @@ void swap(int *first, int *second);
 
 int main(void)
 {
-    int value1;
-    int value2;
+    int left;
+    int right;
 
-    if (scanf("%d,%d", &value1, &value2) != 2)
+    if (scanf("%d %d", &left, &right) != 2)
     {
         return 0;
     }
 
-    swap(&value1, &value2);
+    swap(&left, &right);
 
-    printf("%d,%d\n", value1, value2);
+    printf("%d,%d\n", left, right);
 
     return 0;
 }
 
 void swap(int *first, int *second)
 {
-    int saved = *first;
+    int saved;
 
+    saved = *first;
     *first = *second;
     *second = saved;
 }
